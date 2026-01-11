@@ -1,4 +1,4 @@
-# ✨ AURA OS: Returns to Utopia
+# ✨ AURA: Augmented Reality User Assistant
 ### *Because the future shouldn't be about optimization—it should be about YOU.*
 
 > "AI Assistants do not prompt creativity, they don’t support you... they’re like mouthwash, made to rinse, discard, and repeat the issues... In a world that strives on personalization, does it really give you that enhansive immersive experience?"
@@ -71,6 +71,7 @@ Meet **Pearl**, **Nova**, and **Luna**.
 *   Node.js & npm
 *   Python 3.8+
 *   An OpenRouter API Key
+*   Make sure .venv set up and node modules
 
 ### 1. Setup Environment
 Create a `.env` file in the root directory:
@@ -104,7 +105,7 @@ Open your browser to `http://localhost:5173`.
 **Hi, I'm Zlata!** 👋
 I'm a Computer Science student at **Western University** with a passion for creative innovation.
 
-I **solo-developed** AURA during **SheHacks**, driven by the belief that technology should amplify our humanity, not replace it. This project is my love letter to the early internet—a time when digital spaces felt personal, expressive, and truly ours.
+I **solo-developed** AURA during **SheHacks X**, driven by the belief that technology should amplify our humanity, not replace it. This project is my love letter to the early internet—a time when digital spaces felt personal, expressive, and truly ours.
 
 ---
 *Built with 💖 for a better future.*
